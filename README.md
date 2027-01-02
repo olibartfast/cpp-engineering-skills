@@ -11,6 +11,19 @@ dependency, testing, and hardening skills in this repository alongside it. Perfo
 lives in
 [olibartfast/performance-engineering-skills](https://github.com/olibartfast/performance-engineering-skills).
 
+## Install globally for Codex
+
+Run this command from any directory to make every skill in this repository available
+to Codex across your projects. You need Node.js and `npx`.
+
+```bash
+npx --yes skills@latest add olibartfast/cpp-engineering-skills --global --agent codex --skill '*' --yes
+```
+
+Open Codex in another project and type `$` to find the installed skills.
+To install just one skill, replace `'*'` with its name. Omit `--global` only if you
+want to install into the current project.
+
 ## Install with `npx`
 
 Install every skill in this repository for every agent supported by the
@@ -58,7 +71,7 @@ Pass additional supported `skills add` options after the script name; for exampl
 
 ```bash
 ./scripts/install-cpp-engineering-skills.sh --global
-./scripts/install-cpp-engineering-skills.sh --agent codex
+./scripts/install-cpp-engineering-skills.sh --global --agent codex
 ./scripts/install-cpp-engineering-skills.sh --agent '*'
 ```
 
